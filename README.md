@@ -97,8 +97,8 @@ USE_DRIVE = True
 Из корня репозитория:
 
 ```bash
-DPO_ADAPTER="adapters/dpo"
-GRPO_ADAPTER="adapters/grpo"
+DPO_ADAPTER="2Emo2Live/hw4_dpo_adapter"
+GRPO_ADAPTER="2Emo2Live/hw4_grpo_adapter"
 
 # Baseline, без адаптера
 python predict.py --adapter none \
